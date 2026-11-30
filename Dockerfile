@@ -19,7 +19,7 @@ RUN --mount=type=cache,target=/root/.m2 \
     && cp target/afiliados-*.jar /build/app.jar
 
 # ---------- Etapa 2: ejecución (solo JRE + el JAR) ----------
-FROM eclipse-temurin:17.0.21_9-jre-alpine@sha256:e2ba4e947bd5e236a9866fbdda03e4936036cb9e9d16ea0d84d103d6634a5c21
+FROM eclipse-temurin:17.0.21.1_2-jre-alpine@sha256:2b4113ae80e31f103b284dd3bc3e008add670cf8555417b5b289fa1128f2f0a3
 
 # Usuario de sistema sin privilegios, sin home ni shell de login. UID fijo para poder auditarlo.
 RUN addgroup -S -g 10001 afiliados \
